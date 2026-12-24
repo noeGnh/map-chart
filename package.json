@@ -62,7 +62,7 @@
     "eslint-plugin-vue": "^9.33.0",
     "husky": "^9.1.7",
     "jsdom": "^31.0.1",
-    "lint-staged": "^17.7.0",
+    "lint-staged": "^17.7.1",
     "prettier": "^3.10.3",
     "typescript": "~6.0.3",
     "unplugin-auto-import": "^21.1.0",
