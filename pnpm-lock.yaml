@@ -12,8 +12,8 @@ importers:
         specifier: ^6.0.3
         version: 6.0.3(@vue/compiler-sfc@3.5.48)(prettier@3.10.3)(supports-color@7.2.0)
       '@tsconfig/node22':
-        specifier: ^22.0.7
-        version: 22.0.7
+        specifier: ^22.0.8
+        version: 22.0.8
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
@@ -1427,8 +1427,8 @@ packages:
       svelte:
         optional: true
 
-  '@tsconfig/node22@22.0.7':
-    resolution: {integrity: sha512-xnYM5q+HTeLm+jRBIB7Mu61OyOmNpgzPmJuhwPODSyITDPIWVK2TXxn/+O5fJ4n/P0u/gPsgSyPw/Dl3Cz/L4g==}
+  '@tsconfig/node22@22.0.8':
+    resolution: {integrity: sha512-l0JRIZDVOduDmdmT2785f5vjfJFggs3myL09gg+kH3m8TOM90Xk36kIpMEef6ZFYb4RmkeCEP600HuoGtZvHTA==}
 
   '@tybys/wasm-util@0.10.3':
     resolution: {integrity: sha512-F3fo1MYrRJYL3zER0OUOmkutjr1Vp23m7OsSgp7nq4SP6OqX6C/56XFIPAl5bt3zaBRjmW7SGz3u/6LwFpYcOg==}
@@ -5216,7 +5216,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@tsconfig/node22@22.0.7': {}
+  '@tsconfig/node22@22.0.8': {}
 
   '@tybys/wasm-util@0.10.3':
     dependencies:
